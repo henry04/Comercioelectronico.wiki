@@ -1,1 +1,1 @@
-Welcome to the Comercioelectronico wiki!
+Bienvenido a la wiki de Comercioelectronico!
